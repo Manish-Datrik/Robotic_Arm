@@ -1,7 +1,7 @@
 # SCARA Robotic Arm with Mechanical Gripper
 
 ## Overview
-
+Printables:- https://www.printables.com/model/1951664-robotic_arm
 This project is a 3D CAD design of a SCARA robotic arm with a mechanical gripper, created using Autodesk Fusion 360.
 
 The main goal was to design a complete robotic arm by modelling individual mechanical components and assembling them into one working mechanism. The design includes a rotating base, two horizontal arms, a vertical movement system, a rotating wrist, and a two-finger mechanical gripper.
